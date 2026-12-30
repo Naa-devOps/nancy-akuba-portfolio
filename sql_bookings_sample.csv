@@ -1,0 +1,601 @@
+booking_id,booking_date,customer_id,area,service,amount_ghs,status,rating
+1,2026-03-19,C013,Madina,Home cleaning,300,Completed,3
+2,2026-09-17,C023,Spintex,Deep cleaning,630,Completed,3
+3,2026-08-06,C145,Madina,Home cleaning,250,Completed,5
+4,2026-02-01,C102,Madina,Deep cleaning,600,Completed,3
+5,2026-05-29,C139,Madina,Laundry,170,Completed,4
+6,2026-04-03,C147,Adenta,Laundry,120,Completed,3
+7,2026-10-16,C053,Spintex,Office cleaning,500,Completed,4
+8,2026-10-27,C093,East Legon,Home cleaning,250,Cancelled,
+9,2026-05-05,C077,Osu,Office cleaning,480,Completed,5
+10,2026-05-28,C019,Madina,Office cleaning,500,Completed,4
+11,2026-03-19,C108,Madina,Office cleaning,430,Cancelled,
+12,2026-10-21,C081,East Legon,Office cleaning,450,Completed,5
+13,2026-08-22,C024,East Legon,Deep cleaning,630,Completed,5
+14,2026-06-08,C175,Spintex,Home cleaning,250,Completed,5
+15,2026-06-27,C119,East Legon,Laundry,120,Completed,5
+16,2026-04-22,C034,Adenta,Deep cleaning,630,Completed,4
+17,2026-02-11,C103,Osu,Laundry,120,Completed,5
+18,2026-10-09,C107,East Legon,Laundry,150,Completed,5
+19,2026-04-01,C169,Adenta,Home cleaning,230,Completed,4
+20,2026-05-15,C038,Spintex,Deep cleaning,650,Completed,4
+21,2026-03-06,C132,Osu,Deep cleaning,580,Completed,4
+22,2026-10-14,C103,Spintex,Laundry,100,Completed,4
+23,2026-04-08,C054,Spintex,Home cleaning,250,Completed,3
+24,2026-02-22,C039,Osu,Deep cleaning,580,Completed,5
+25,2026-02-06,C158,Spintex,Deep cleaning,600,Completed,5
+26,2026-11-05,C032,Madina,Laundry,150,Completed,5
+27,2026-09-05,C037,Madina,Deep cleaning,600,Completed,5
+28,2026-03-24,C053,Osu,Deep cleaning,600,Completed,3
+29,2026-01-14,C077,Madina,Deep cleaning,600,Completed,5
+30,2026-07-02,C137,Osu,Laundry,170,Completed,4
+31,2026-04-10,C103,Adenta,Home cleaning,250,Completed,5
+32,2026-01-15,C072,Spintex,Home cleaning,250,Cancelled,
+33,2026-11-06,C115,East Legon,Home cleaning,250,Cancelled,
+34,2026-02-22,C051,East Legon,Home cleaning,250,Completed,4
+35,2026-11-09,C123,East Legon,Laundry,100,Completed,5
+36,2026-07-18,C052,Spintex,Home cleaning,250,Completed,4
+37,2026-02-14,C102,Spintex,Deep cleaning,630,Completed,5
+38,2026-03-23,C033,Madina,Home cleaning,250,Completed,5
+39,2026-03-16,C153,Spintex,Deep cleaning,600,Completed,4
+40,2026-01-11,C167,Madina,Deep cleaning,650,Completed,5
+41,2026-04-10,C055,Madina,Home cleaning,250,Completed,4
+42,2026-10-28,C140,Spintex,Deep cleaning,600,Completed,3
+43,2026-08-23,C133,Spintex,Office cleaning,500,Completed,3
+44,2026-09-19,C113,Adenta,Home cleaning,300,Completed,3
+45,2026-03-30,C159,Madina,Office cleaning,500,Completed,3
+46,2026-09-29,C028,Osu,Office cleaning,430,Completed,4
+47,2026-02-20,C144,Madina,Home cleaning,230,Completed,4
+48,2026-09-16,C052,East Legon,Deep cleaning,630,Completed,5
+49,2026-09-17,C179,Osu,Laundry,120,Cancelled,
+50,2026-04-14,C036,Spintex,Laundry,100,Completed,4
+51,2026-05-04,C055,East Legon,Home cleaning,230,Completed,5
+52,2026-11-26,C037,East Legon,Home cleaning,250,Completed,5
+53,2026-02-18,C125,Adenta,Home cleaning,250,Completed,4
+54,2026-09-21,C108,Adenta,Home cleaning,250,Completed,4
+55,2026-01-10,C118,Spintex,Office cleaning,430,Completed,4
+56,2026-06-01,C017,Madina,Deep cleaning,600,Completed,5
+57,2026-05-16,C047,East Legon,Home cleaning,250,Completed,5
+58,2026-05-13,C138,Osu,Laundry,170,Completed,4
+59,2026-05-23,C177,Adenta,Home cleaning,280,Completed,5
+60,2026-01-09,C067,Madina,Home cleaning,300,Completed,5
+61,2026-03-04,C087,Osu,Home cleaning,280,Completed,5
+62,2026-03-08,C062,Madina,Home cleaning,250,Completed,4
+63,2026-06-09,C136,Adenta,Home cleaning,250,Completed,4
+64,2026-05-19,C005,East Legon,Office cleaning,430,Completed,3
+65,2026-10-10,C132,Spintex,Office cleaning,450,Cancelled,
+66,2026-02-24,C167,Spintex,Laundry,150,Completed,5
+67,2026-09-17,C056,Adenta,Laundry,120,Completed,4
+68,2026-11-22,C089,Madina,Laundry,120,Completed,3
+69,2026-05-11,C015,Madina,Deep cleaning,630,Completed,5
+70,2026-05-25,C178,East Legon,Office cleaning,430,Completed,4
+71,2026-08-17,C094,East Legon,Home cleaning,300,Completed,4
+72,2026-06-08,C047,Madina,Home cleaning,250,Completed,4
+73,2026-09-15,C064,Osu,Deep cleaning,580,Completed,3
+74,2026-03-15,C011,Spintex,Laundry,100,Completed,4
+75,2026-02-13,C136,Adenta,Deep cleaning,650,Completed,4
+76,2026-09-11,C159,Adenta,Home cleaning,230,Completed,5
+77,2026-09-20,C180,Osu,Office cleaning,450,Completed,5
+78,2026-10-19,C005,Osu,Office cleaning,450,Completed,3
+79,2026-11-23,C027,Spintex,Home cleaning,280,Completed,5
+80,2026-11-17,C063,Spintex,Deep cleaning,600,Completed,3
+81,2026-09-15,C024,Osu,Office cleaning,430,Completed,5
+82,2026-02-08,C061,Adenta,Deep cleaning,600,Completed,5
+83,2026-09-10,C020,Spintex,Laundry,120,Completed,5
+84,2026-11-26,C154,Adenta,Deep cleaning,600,Completed,4
+85,2026-06-05,C035,Madina,Office cleaning,480,Completed,3
+86,2026-02-20,C173,Spintex,Home cleaning,250,Completed,5
+87,2026-08-27,C031,Osu,Home cleaning,250,Completed,4
+88,2026-08-31,C118,Madina,Home cleaning,300,Completed,5
+89,2026-05-18,C054,Madina,Home cleaning,300,Completed,3
+90,2026-05-15,C034,Osu,Office cleaning,500,Cancelled,
+91,2026-02-27,C060,Spintex,Home cleaning,280,Completed,4
+92,2026-09-09,C104,East Legon,Home cleaning,250,Completed,4
+93,2026-03-03,C001,East Legon,Home cleaning,250,Completed,5
+94,2026-04-11,C075,East Legon,Home cleaning,250,Completed,3
+95,2026-10-29,C110,East Legon,Home cleaning,230,Completed,4
+96,2026-05-27,C039,Adenta,Home cleaning,250,Completed,4
+97,2026-07-11,C110,Madina,Home cleaning,280,Completed,5
+98,2026-10-09,C021,Madina,Laundry,150,Completed,4
+99,2026-11-26,C125,Madina,Office cleaning,500,Completed,3
+100,2026-06-25,C066,East Legon,Deep cleaning,630,Completed,5
+101,2026-10-13,C031,Adenta,Home cleaning,250,Completed,3
+102,2026-09-12,C116,East Legon,Deep cleaning,630,Completed,4
+103,2026-05-05,C088,Osu,Deep cleaning,580,Completed,4
+104,2026-10-19,C006,Spintex,Home cleaning,280,Completed,4
+105,2026-07-12,C016,Spintex,Deep cleaning,600,Completed,5
+106,2026-09-15,C056,Madina,Home cleaning,250,Completed,5
+107,2026-11-27,C080,Madina,Home cleaning,250,Completed,3
+108,2026-08-31,C126,Madina,Office cleaning,430,Cancelled,
+109,2026-09-28,C115,Adenta,Home cleaning,230,Completed,4
+110,2026-02-25,C180,Spintex,Home cleaning,230,Cancelled,
+111,2026-01-21,C033,Adenta,Deep cleaning,650,Completed,5
+112,2026-06-05,C161,East Legon,Deep cleaning,650,Cancelled,
+113,2026-02-27,C077,Osu,Deep cleaning,650,Completed,4
+114,2026-11-04,C138,East Legon,Home cleaning,280,Completed,4
+115,2026-05-05,C061,Osu,Home cleaning,250,Completed,3
+116,2026-11-29,C006,Adenta,Home cleaning,280,Completed,5
+117,2026-02-11,C171,Spintex,Deep cleaning,600,Completed,4
+118,2026-06-23,C093,Spintex,Home cleaning,250,Completed,3
+119,2026-09-16,C127,Adenta,Home cleaning,250,Completed,5
+120,2026-08-27,C076,Madina,Home cleaning,300,Completed,4
+121,2026-04-25,C171,Madina,Home cleaning,300,Completed,3
+122,2026-04-20,C153,Adenta,Home cleaning,280,Completed,3
+123,2026-07-21,C081,Madina,Home cleaning,230,Completed,5
+124,2026-04-05,C135,Spintex,Home cleaning,230,Completed,4
+125,2026-07-11,C114,Adenta,Office cleaning,430,Cancelled,
+126,2026-05-24,C108,Madina,Home cleaning,300,Completed,5
+127,2026-07-02,C080,Spintex,Home cleaning,230,Completed,3
+128,2026-07-10,C115,Adenta,Deep cleaning,600,Completed,4
+129,2026-01-16,C064,Spintex,Laundry,100,Completed,4
+130,2026-02-01,C017,Osu,Deep cleaning,600,Completed,4
+131,2026-11-12,C177,East Legon,Home cleaning,250,Completed,4
+132,2026-11-01,C163,Madina,Office cleaning,430,Cancelled,
+133,2026-02-24,C120,Spintex,Laundry,120,Completed,5
+134,2026-03-09,C047,Madina,Laundry,120,Cancelled,
+135,2026-03-19,C084,East Legon,Laundry,150,Completed,4
+136,2026-02-10,C101,Adenta,Office cleaning,450,Completed,4
+137,2026-09-04,C084,Adenta,Deep cleaning,630,Completed,5
+138,2026-05-16,C054,Madina,Laundry,150,Completed,4
+139,2026-08-17,C035,Spintex,Office cleaning,480,Completed,5
+140,2026-10-03,C171,Madina,Office cleaning,450,Completed,4
+141,2026-07-10,C067,Adenta,Deep cleaning,630,Completed,4
+142,2026-03-20,C149,Adenta,Home cleaning,250,Completed,3
+143,2026-05-06,C060,Madina,Home cleaning,280,Completed,5
+144,2026-09-01,C060,Spintex,Home cleaning,250,Completed,3
+145,2026-03-03,C154,Osu,Home cleaning,250,Completed,5
+146,2026-04-02,C067,Madina,Home cleaning,230,Completed,5
+147,2026-06-29,C095,East Legon,Office cleaning,450,Completed,3
+148,2026-01-20,C167,Adenta,Laundry,100,Completed,5
+149,2026-07-10,C080,Madina,Home cleaning,250,Completed,3
+150,2026-09-05,C026,Spintex,Deep cleaning,650,Completed,4
+151,2026-03-25,C070,Spintex,Deep cleaning,600,Completed,5
+152,2026-01-27,C146,East Legon,Home cleaning,280,Completed,4
+153,2026-07-06,C101,Spintex,Laundry,120,Completed,5
+154,2026-03-22,C024,Spintex,Home cleaning,300,Completed,5
+155,2026-03-25,C014,Osu,Deep cleaning,600,Completed,5
+156,2026-02-15,C095,Osu,Laundry,120,Completed,3
+157,2026-09-24,C018,Madina,Home cleaning,280,Completed,4
+158,2026-04-12,C012,Spintex,Laundry,120,Completed,3
+159,2026-07-18,C159,Adenta,Laundry,120,Completed,5
+160,2026-04-11,C047,Osu,Deep cleaning,600,Completed,3
+161,2026-03-22,C032,Adenta,Laundry,120,Completed,5
+162,2026-04-09,C144,Madina,Laundry,120,Completed,3
+163,2026-10-09,C079,Spintex,Deep cleaning,600,Completed,5
+164,2026-07-08,C113,Adenta,Home cleaning,230,Completed,3
+165,2026-08-27,C159,Spintex,Laundry,120,Completed,5
+166,2026-02-04,C111,East Legon,Home cleaning,230,Completed,5
+167,2026-01-21,C034,Madina,Deep cleaning,600,Completed,5
+168,2026-01-28,C097,Adenta,Deep cleaning,580,Completed,5
+169,2026-02-26,C126,East Legon,Laundry,120,Completed,5
+170,2026-04-24,C090,Osu,Office cleaning,450,Completed,4
+171,2026-05-21,C117,Adenta,Laundry,120,Cancelled,
+172,2026-09-03,C068,Osu,Deep cleaning,650,Completed,4
+173,2026-04-12,C042,East Legon,Home cleaning,250,Completed,5
+174,2026-05-16,C136,Madina,Home cleaning,250,Completed,5
+175,2026-09-24,C027,East Legon,Deep cleaning,650,Completed,5
+176,2026-07-10,C095,Osu,Home cleaning,250,Completed,4
+177,2026-08-15,C158,Madina,Office cleaning,450,Completed,5
+178,2026-11-24,C150,East Legon,Home cleaning,230,Cancelled,
+179,2026-04-24,C158,Spintex,Office cleaning,480,Completed,5
+180,2026-03-09,C157,Madina,Laundry,100,Completed,3
+181,2026-06-05,C092,Osu,Deep cleaning,600,Completed,4
+182,2026-03-10,C160,Spintex,Home cleaning,250,Completed,3
+183,2026-05-05,C116,Madina,Laundry,100,Completed,5
+184,2026-05-19,C068,Madina,Laundry,100,Completed,5
+185,2026-06-29,C149,Spintex,Deep cleaning,650,Completed,5
+186,2026-05-08,C001,Madina,Office cleaning,430,Completed,5
+187,2026-05-02,C027,Madina,Home cleaning,300,Completed,5
+188,2026-03-14,C133,Osu,Laundry,170,Completed,5
+189,2026-11-10,C080,Madina,Home cleaning,250,Completed,5
+190,2026-09-02,C002,Spintex,Laundry,150,Completed,5
+191,2026-08-20,C027,East Legon,Deep cleaning,600,Completed,5
+192,2026-05-15,C069,Osu,Home cleaning,280,Completed,5
+193,2026-05-16,C056,Madina,Laundry,170,Completed,3
+194,2026-05-01,C052,Adenta,Home cleaning,250,Completed,4
+195,2026-11-04,C162,Osu,Home cleaning,280,Completed,4
+196,2026-01-04,C112,Adenta,Deep cleaning,650,Completed,5
+197,2026-07-20,C020,Osu,Office cleaning,450,Completed,3
+198,2026-02-24,C042,East Legon,Home cleaning,250,Completed,5
+199,2026-03-12,C163,Madina,Home cleaning,230,Completed,5
+200,2026-10-30,C052,Osu,Home cleaning,230,Completed,5
+201,2026-07-16,C053,Adenta,Office cleaning,430,Completed,3
+202,2026-11-21,C162,East Legon,Laundry,150,Completed,3
+203,2026-11-27,C082,East Legon,Home cleaning,280,Completed,4
+204,2026-05-25,C095,East Legon,Home cleaning,300,Completed,5
+205,2026-11-13,C106,Madina,Laundry,150,Completed,5
+206,2026-08-29,C138,Osu,Home cleaning,250,Completed,5
+207,2026-10-22,C044,Spintex,Laundry,100,Completed,5
+208,2026-01-28,C126,Madina,Home cleaning,280,Completed,5
+209,2026-09-11,C132,East Legon,Laundry,170,Completed,5
+210,2026-04-20,C060,Spintex,Home cleaning,250,Cancelled,
+211,2026-11-22,C126,Osu,Home cleaning,230,Completed,5
+212,2026-07-25,C023,Spintex,Home cleaning,230,Cancelled,
+213,2026-06-05,C140,Osu,Home cleaning,250,Completed,4
+214,2026-04-30,C033,Osu,Laundry,170,Cancelled,
+215,2026-11-06,C090,Osu,Office cleaning,450,Completed,5
+216,2026-08-19,C083,Adenta,Laundry,150,Completed,4
+217,2026-10-24,C086,Spintex,Office cleaning,450,Completed,5
+218,2026-11-13,C040,Adenta,Home cleaning,250,Completed,5
+219,2026-05-01,C049,East Legon,Home cleaning,230,Completed,4
+220,2026-04-11,C038,East Legon,Office cleaning,450,Completed,4
+221,2026-11-23,C072,Adenta,Home cleaning,280,Cancelled,
+222,2026-01-07,C112,Adenta,Deep cleaning,650,Completed,5
+223,2026-01-12,C155,Spintex,Home cleaning,230,Completed,5
+224,2026-08-09,C151,Spintex,Laundry,120,Completed,5
+225,2026-11-25,C059,Adenta,Office cleaning,430,Completed,4
+226,2026-11-18,C108,Adenta,Home cleaning,280,Completed,5
+227,2026-05-09,C124,Spintex,Deep cleaning,580,Completed,5
+228,2026-04-04,C084,Madina,Home cleaning,280,Completed,5
+229,2026-02-24,C140,Adenta,Laundry,120,Completed,5
+230,2026-04-13,C026,Osu,Laundry,150,Completed,5
+231,2026-09-20,C095,Osu,Office cleaning,450,Completed,4
+232,2026-04-18,C048,Spintex,Laundry,170,Cancelled,
+233,2026-03-04,C158,East Legon,Office cleaning,430,Completed,4
+234,2026-02-01,C108,Spintex,Home cleaning,250,Completed,5
+235,2026-06-05,C135,Adenta,Home cleaning,280,Completed,4
+236,2026-02-05,C163,Adenta,Home cleaning,280,Completed,5
+237,2026-03-16,C164,Spintex,Office cleaning,480,Completed,5
+238,2026-11-29,C121,East Legon,Office cleaning,450,Completed,4
+239,2026-05-10,C174,Adenta,Home cleaning,280,Cancelled,
+240,2026-05-24,C168,East Legon,Home cleaning,250,Completed,4
+241,2026-11-23,C093,Adenta,Home cleaning,250,Completed,5
+242,2026-10-17,C036,Osu,Home cleaning,250,Cancelled,
+243,2026-01-08,C054,Madina,Deep cleaning,600,Completed,4
+244,2026-03-15,C048,Spintex,Home cleaning,250,Completed,5
+245,2026-07-26,C043,Osu,Home cleaning,300,Completed,5
+246,2026-10-08,C077,Adenta,Home cleaning,280,Completed,5
+247,2026-08-13,C030,Osu,Deep cleaning,580,Completed,4
+248,2026-03-13,C143,Madina,Home cleaning,280,Completed,4
+249,2026-09-09,C043,Osu,Home cleaning,300,Completed,5
+250,2026-06-14,C145,Spintex,Home cleaning,250,Completed,5
+251,2026-08-03,C174,Madina,Home cleaning,250,Cancelled,
+252,2026-11-22,C006,Osu,Deep cleaning,580,Completed,5
+253,2026-06-19,C025,Osu,Laundry,150,Completed,4
+254,2026-01-18,C107,Adenta,Laundry,120,Completed,3
+255,2026-06-24,C135,Osu,Office cleaning,450,Completed,4
+256,2026-05-09,C075,East Legon,Home cleaning,250,Completed,5
+257,2026-09-15,C130,East Legon,Home cleaning,250,Cancelled,
+258,2026-03-02,C082,East Legon,Office cleaning,450,Completed,5
+259,2026-01-21,C142,Spintex,Deep cleaning,650,Completed,5
+260,2026-02-25,C049,Spintex,Home cleaning,300,Completed,5
+261,2026-09-14,C157,Spintex,Home cleaning,300,Cancelled,
+262,2026-11-02,C022,Adenta,Home cleaning,230,Completed,5
+263,2026-03-31,C047,Madina,Deep cleaning,630,Completed,5
+264,2026-01-07,C036,East Legon,Laundry,170,Completed,5
+265,2026-04-05,C082,Madina,Laundry,150,Completed,5
+266,2026-01-28,C134,Madina,Deep cleaning,580,Completed,5
+267,2026-07-27,C004,Spintex,Home cleaning,300,Completed,5
+268,2026-03-21,C106,Osu,Laundry,100,Completed,3
+269,2026-03-19,C110,Madina,Deep cleaning,580,Completed,5
+270,2026-02-15,C032,Adenta,Home cleaning,280,Completed,3
+271,2026-05-05,C048,Madina,Office cleaning,450,Completed,5
+272,2026-03-16,C022,East Legon,Office cleaning,500,Completed,5
+273,2026-05-11,C014,Madina,Deep cleaning,580,Cancelled,
+274,2026-11-30,C159,Madina,Home cleaning,280,Completed,4
+275,2026-03-26,C125,Osu,Office cleaning,430,Cancelled,
+276,2026-10-22,C121,Adenta,Home cleaning,250,Completed,5
+277,2026-11-27,C107,Spintex,Home cleaning,280,Completed,5
+278,2026-05-20,C146,East Legon,Deep cleaning,600,Completed,4
+279,2026-11-30,C154,East Legon,Deep cleaning,650,Completed,5
+280,2026-03-19,C080,Osu,Home cleaning,280,Completed,5
+281,2026-07-18,C155,Adenta,Home cleaning,280,Completed,4
+282,2026-05-15,C041,Osu,Home cleaning,230,Completed,4
+283,2026-10-20,C141,Spintex,Home cleaning,250,Completed,5
+284,2026-09-06,C052,Adenta,Deep cleaning,600,Completed,5
+285,2026-08-27,C066,Osu,Office cleaning,430,Completed,5
+286,2026-02-14,C091,Madina,Deep cleaning,600,Completed,4
+287,2026-05-13,C134,East Legon,Deep cleaning,630,Completed,5
+288,2026-04-19,C047,East Legon,Home cleaning,250,Completed,5
+289,2026-09-22,C064,Madina,Home cleaning,280,Completed,4
+290,2026-11-20,C021,Adenta,Home cleaning,250,Completed,5
+291,2026-09-23,C025,Madina,Home cleaning,250,Completed,5
+292,2026-09-06,C055,East Legon,Laundry,120,Completed,4
+293,2026-10-31,C034,East Legon,Laundry,100,Completed,4
+294,2026-07-13,C014,Madina,Laundry,170,Completed,4
+295,2026-09-07,C017,Osu,Office cleaning,480,Cancelled,
+296,2026-02-16,C145,Adenta,Laundry,100,Completed,5
+297,2026-07-21,C041,East Legon,Office cleaning,450,Completed,5
+298,2026-01-20,C091,Madina,Home cleaning,300,Cancelled,
+299,2026-01-25,C132,Spintex,Laundry,100,Completed,3
+300,2026-01-03,C174,East Legon,Home cleaning,300,Cancelled,
+301,2026-02-23,C096,East Legon,Deep cleaning,630,Completed,3
+302,2026-03-28,C037,Madina,Deep cleaning,630,Completed,5
+303,2026-01-19,C057,Madina,Home cleaning,300,Completed,5
+304,2026-03-13,C025,Spintex,Laundry,100,Completed,5
+305,2026-06-23,C060,Spintex,Deep cleaning,580,Completed,5
+306,2026-04-24,C047,Spintex,Home cleaning,300,Completed,5
+307,2026-03-18,C106,Adenta,Home cleaning,250,Completed,3
+308,2026-06-01,C043,East Legon,Deep cleaning,630,Completed,3
+309,2026-09-05,C132,Madina,Deep cleaning,600,Completed,5
+310,2026-03-03,C052,East Legon,Laundry,150,Completed,5
+311,2026-05-02,C075,Spintex,Laundry,120,Completed,3
+312,2026-05-31,C164,Madina,Office cleaning,480,Completed,5
+313,2026-03-13,C135,East Legon,Home cleaning,250,Completed,4
+314,2026-07-29,C147,Adenta,Home cleaning,250,Completed,5
+315,2026-04-28,C051,Osu,Deep cleaning,580,Completed,5
+316,2026-09-11,C045,Adenta,Laundry,120,Completed,5
+317,2026-04-09,C052,Madina,Office cleaning,430,Completed,5
+318,2026-01-29,C089,East Legon,Deep cleaning,600,Completed,5
+319,2026-09-10,C105,Spintex,Laundry,120,Completed,5
+320,2026-04-06,C094,Madina,Home cleaning,250,Completed,5
+321,2026-01-03,C115,Osu,Deep cleaning,580,Completed,3
+322,2026-06-14,C098,Osu,Office cleaning,430,Completed,4
+323,2026-09-11,C007,Osu,Home cleaning,300,Completed,3
+324,2026-02-15,C047,Adenta,Home cleaning,230,Completed,4
+325,2026-01-16,C179,Adenta,Deep cleaning,600,Completed,3
+326,2026-10-23,C062,Spintex,Deep cleaning,580,Completed,4
+327,2026-04-02,C032,Spintex,Home cleaning,280,Completed,5
+328,2026-02-26,C104,Adenta,Office cleaning,500,Completed,5
+329,2026-03-17,C119,Spintex,Laundry,120,Completed,5
+330,2026-11-22,C108,Osu,Home cleaning,300,Completed,5
+331,2026-01-27,C087,Spintex,Home cleaning,250,Completed,5
+332,2026-10-16,C083,Spintex,Office cleaning,500,Completed,3
+333,2026-06-30,C109,Madina,Deep cleaning,600,Completed,3
+334,2026-06-16,C130,Madina,Home cleaning,250,Completed,3
+335,2026-08-21,C011,Madina,Laundry,170,Completed,4
+336,2026-05-20,C010,Osu,Office cleaning,430,Completed,4
+337,2026-08-11,C011,East Legon,Deep cleaning,580,Completed,4
+338,2026-03-03,C132,East Legon,Deep cleaning,580,Completed,4
+339,2026-03-17,C131,Adenta,Deep cleaning,600,Completed,5
+340,2026-05-21,C023,Osu,Deep cleaning,600,Completed,5
+341,2026-10-19,C099,Adenta,Deep cleaning,650,Completed,5
+342,2026-10-08,C123,Spintex,Deep cleaning,600,Completed,3
+343,2026-04-07,C099,Osu,Home cleaning,280,Completed,3
+344,2026-05-03,C084,Spintex,Home cleaning,250,Completed,4
+345,2026-06-01,C006,Adenta,Laundry,170,Completed,3
+346,2026-08-14,C133,Spintex,Laundry,150,Completed,4
+347,2026-09-24,C174,Adenta,Office cleaning,480,Completed,4
+348,2026-04-14,C071,Osu,Home cleaning,230,Completed,5
+349,2026-09-01,C162,Adenta,Office cleaning,480,Completed,5
+350,2026-10-09,C128,Spintex,Home cleaning,300,Completed,3
+351,2026-05-24,C156,Madina,Laundry,150,Completed,5
+352,2026-05-28,C075,East Legon,Office cleaning,480,Completed,5
+353,2026-11-28,C128,Spintex,Deep cleaning,630,Completed,4
+354,2026-03-16,C097,Osu,Deep cleaning,600,Completed,3
+355,2026-06-15,C156,Adenta,Laundry,120,Cancelled,
+356,2026-08-07,C003,Madina,Home cleaning,230,Completed,4
+357,2026-06-03,C080,Osu,Laundry,170,Cancelled,
+358,2026-09-22,C176,Spintex,Laundry,150,Completed,4
+359,2026-06-29,C003,Madina,Home cleaning,300,Completed,4
+360,2026-09-14,C144,Osu,Home cleaning,250,Completed,5
+361,2026-09-07,C160,Osu,Laundry,120,Completed,5
+362,2026-02-17,C082,East Legon,Office cleaning,430,Completed,5
+363,2026-02-26,C076,East Legon,Deep cleaning,650,Completed,5
+364,2026-03-22,C131,Adenta,Home cleaning,300,Completed,5
+365,2026-01-31,C155,Madina,Home cleaning,250,Completed,5
+366,2026-01-22,C003,Madina,Deep cleaning,600,Completed,5
+367,2026-06-05,C026,Osu,Deep cleaning,580,Completed,5
+368,2026-09-12,C146,East Legon,Home cleaning,300,Completed,5
+369,2026-04-12,C032,Adenta,Home cleaning,250,Completed,5
+370,2026-01-15,C044,Osu,Deep cleaning,630,Completed,5
+371,2026-02-01,C176,Osu,Deep cleaning,600,Completed,3
+372,2026-05-22,C069,Madina,Home cleaning,300,Completed,3
+373,2026-11-16,C014,Adenta,Home cleaning,280,Completed,5
+374,2026-08-14,C062,Adenta,Laundry,120,Completed,3
+375,2026-03-30,C117,East Legon,Laundry,150,Completed,5
+376,2026-09-11,C018,Adenta,Laundry,150,Cancelled,
+377,2026-10-27,C080,Spintex,Office cleaning,480,Completed,3
+378,2026-02-14,C092,Spintex,Laundry,120,Completed,3
+379,2026-07-22,C030,East Legon,Laundry,170,Completed,5
+380,2026-11-30,C032,Spintex,Home cleaning,250,Completed,5
+381,2026-08-28,C061,Spintex,Home cleaning,230,Completed,4
+382,2026-03-21,C034,Madina,Home cleaning,250,Completed,4
+383,2026-03-07,C120,Adenta,Laundry,120,Completed,4
+384,2026-07-27,C149,Adenta,Home cleaning,250,Completed,5
+385,2026-04-27,C173,Adenta,Deep cleaning,600,Completed,5
+386,2026-07-08,C104,Osu,Home cleaning,300,Completed,4
+387,2026-03-04,C024,Osu,Laundry,120,Completed,5
+388,2026-01-15,C146,Adenta,Office cleaning,450,Completed,3
+389,2026-04-01,C060,East Legon,Office cleaning,450,Completed,5
+390,2026-10-15,C129,East Legon,Home cleaning,250,Cancelled,
+391,2026-06-09,C074,Adenta,Home cleaning,280,Completed,4
+392,2026-08-26,C161,Adenta,Home cleaning,250,Completed,4
+393,2026-06-29,C007,Spintex,Home cleaning,250,Completed,5
+394,2026-11-18,C075,Madina,Home cleaning,250,Completed,5
+395,2026-01-21,C156,Adenta,Office cleaning,480,Completed,4
+396,2026-07-14,C142,East Legon,Home cleaning,250,Completed,5
+397,2026-09-12,C066,Spintex,Home cleaning,300,Completed,4
+398,2026-05-27,C150,Osu,Home cleaning,230,Cancelled,
+399,2026-02-26,C082,Adenta,Laundry,120,Completed,5
+400,2026-07-21,C158,Adenta,Home cleaning,250,Cancelled,
+401,2026-06-28,C109,Spintex,Deep cleaning,600,Cancelled,
+402,2026-11-18,C131,Madina,Office cleaning,450,Completed,4
+403,2026-03-07,C049,Madina,Deep cleaning,650,Completed,4
+404,2026-11-23,C067,Adenta,Deep cleaning,580,Completed,4
+405,2026-02-17,C080,Adenta,Home cleaning,250,Completed,5
+406,2026-09-05,C062,Madina,Deep cleaning,650,Completed,5
+407,2026-11-25,C077,Adenta,Home cleaning,250,Completed,5
+408,2026-11-19,C141,Spintex,Home cleaning,250,Completed,5
+409,2026-08-25,C104,Adenta,Home cleaning,230,Completed,5
+410,2026-09-07,C016,East Legon,Home cleaning,250,Completed,4
+411,2026-08-18,C042,East Legon,Office cleaning,480,Cancelled,
+412,2026-07-05,C143,Madina,Deep cleaning,580,Completed,3
+413,2026-09-06,C085,Osu,Laundry,120,Completed,3
+414,2026-08-11,C140,East Legon,Deep cleaning,580,Completed,4
+415,2026-05-27,C168,East Legon,Home cleaning,250,Completed,3
+416,2026-01-13,C038,East Legon,Office cleaning,450,Completed,4
+417,2026-03-28,C080,Osu,Deep cleaning,600,Completed,4
+418,2026-07-02,C095,Adenta,Deep cleaning,650,Completed,5
+419,2026-05-10,C011,Madina,Laundry,170,Completed,5
+420,2026-07-26,C056,Spintex,Laundry,150,Cancelled,
+421,2026-03-22,C155,Osu,Deep cleaning,580,Cancelled,
+422,2026-04-27,C114,Spintex,Home cleaning,230,Completed,5
+423,2026-09-03,C096,Madina,Laundry,100,Completed,5
+424,2026-09-19,C073,Madina,Laundry,100,Completed,5
+425,2026-06-23,C003,Adenta,Home cleaning,250,Completed,4
+426,2026-10-16,C146,Adenta,Home cleaning,280,Completed,3
+427,2026-08-24,C137,Adenta,Home cleaning,280,Completed,5
+428,2026-01-31,C085,Osu,Deep cleaning,600,Completed,5
+429,2026-07-08,C166,Adenta,Home cleaning,250,Completed,5
+430,2026-11-21,C049,Adenta,Deep cleaning,630,Completed,5
+431,2026-10-24,C149,Spintex,Home cleaning,250,Completed,5
+432,2026-07-22,C059,Adenta,Deep cleaning,600,Completed,5
+433,2026-05-10,C049,Osu,Home cleaning,250,Completed,5
+434,2026-08-23,C147,Madina,Home cleaning,300,Completed,5
+435,2026-07-28,C113,Adenta,Deep cleaning,650,Completed,5
+436,2026-02-28,C132,Madina,Office cleaning,480,Completed,5
+437,2026-03-29,C050,Osu,Home cleaning,280,Cancelled,
+438,2026-03-12,C159,Madina,Office cleaning,480,Completed,4
+439,2026-01-08,C055,Spintex,Home cleaning,250,Completed,3
+440,2026-02-14,C052,Osu,Home cleaning,230,Completed,5
+441,2026-03-28,C088,Madina,Laundry,120,Completed,3
+442,2026-09-26,C126,Madina,Home cleaning,300,Cancelled,
+443,2026-07-02,C155,Madina,Home cleaning,230,Completed,5
+444,2026-05-11,C178,Spintex,Office cleaning,430,Completed,5
+445,2026-02-28,C125,Madina,Deep cleaning,580,Completed,5
+446,2026-10-11,C176,Spintex,Home cleaning,250,Cancelled,
+447,2026-05-09,C177,East Legon,Deep cleaning,630,Completed,3
+448,2026-03-19,C124,Madina,Home cleaning,230,Completed,3
+449,2026-11-27,C101,Spintex,Deep cleaning,600,Completed,5
+450,2026-04-28,C157,Osu,Home cleaning,230,Completed,4
+451,2026-06-09,C151,Osu,Deep cleaning,580,Completed,4
+452,2026-08-28,C120,Spintex,Laundry,120,Completed,4
+453,2026-09-05,C006,Adenta,Home cleaning,280,Completed,5
+454,2026-11-20,C172,Adenta,Deep cleaning,600,Completed,4
+455,2026-05-15,C147,Osu,Home cleaning,300,Completed,5
+456,2026-01-18,C025,Adenta,Laundry,150,Cancelled,
+457,2026-11-21,C073,Adenta,Deep cleaning,600,Completed,5
+458,2026-06-24,C131,Adenta,Home cleaning,250,Completed,5
+459,2026-06-21,C087,East Legon,Office cleaning,480,Completed,5
+460,2026-05-01,C039,Adenta,Laundry,120,Cancelled,
+461,2026-08-21,C102,Osu,Home cleaning,250,Completed,5
+462,2026-03-15,C079,East Legon,Deep cleaning,650,Completed,5
+463,2026-06-24,C049,Osu,Laundry,100,Completed,5
+464,2026-06-30,C092,Spintex,Home cleaning,230,Cancelled,
+465,2026-06-13,C071,East Legon,Laundry,170,Completed,3
+466,2026-05-18,C006,Adenta,Home cleaning,230,Completed,4
+467,2026-11-05,C129,Madina,Home cleaning,250,Completed,4
+468,2026-03-08,C021,Madina,Home cleaning,300,Completed,4
+469,2026-04-07,C165,Madina,Home cleaning,250,Completed,5
+470,2026-06-17,C007,Spintex,Home cleaning,280,Completed,5
+471,2026-03-31,C107,Madina,Laundry,100,Completed,5
+472,2026-09-11,C103,East Legon,Home cleaning,280,Cancelled,
+473,2026-01-14,C145,East Legon,Laundry,100,Cancelled,
+474,2026-06-18,C005,Adenta,Home cleaning,250,Completed,3
+475,2026-02-16,C093,Spintex,Office cleaning,450,Completed,5
+476,2026-10-12,C155,Osu,Deep cleaning,600,Completed,4
+477,2026-09-02,C166,East Legon,Deep cleaning,650,Completed,5
+478,2026-05-23,C136,East Legon,Deep cleaning,600,Completed,4
+479,2026-02-21,C093,Adenta,Deep cleaning,600,Completed,4
+480,2026-01-15,C032,Madina,Laundry,170,Completed,5
+481,2026-04-04,C156,East Legon,Deep cleaning,600,Completed,5
+482,2026-03-24,C090,Adenta,Laundry,150,Completed,5
+483,2026-11-22,C100,Spintex,Deep cleaning,600,Cancelled,
+484,2026-01-14,C004,Madina,Home cleaning,280,Completed,5
+485,2026-04-27,C105,Spintex,Home cleaning,250,Completed,3
+486,2026-08-11,C091,Adenta,Home cleaning,250,Completed,5
+487,2026-06-02,C128,Adenta,Deep cleaning,650,Completed,5
+488,2026-05-17,C035,East Legon,Deep cleaning,600,Cancelled,
+489,2026-01-03,C064,Adenta,Home cleaning,250,Completed,5
+490,2026-08-20,C014,Adenta,Deep cleaning,600,Completed,3
+491,2026-08-13,C036,East Legon,Office cleaning,430,Completed,5
+492,2026-01-05,C078,Adenta,Home cleaning,300,Completed,5
+493,2026-03-28,C102,Madina,Home cleaning,280,Completed,4
+494,2026-07-23,C009,Osu,Laundry,120,Completed,4
+495,2026-01-08,C130,Osu,Deep cleaning,600,Completed,5
+496,2026-01-11,C082,Madina,Office cleaning,430,Completed,3
+497,2026-03-11,C001,Adenta,Deep cleaning,600,Completed,5
+498,2026-10-07,C029,Osu,Home cleaning,250,Completed,5
+499,2026-02-09,C056,Adenta,Laundry,100,Completed,4
+500,2026-05-16,C012,Adenta,Home cleaning,300,Completed,3
+501,2026-07-05,C084,Madina,Office cleaning,480,Completed,5
+502,2026-07-30,C069,Spintex,Deep cleaning,630,Cancelled,
+503,2026-08-03,C039,Spintex,Home cleaning,280,Completed,5
+504,2026-11-22,C156,Osu,Laundry,120,Completed,5
+505,2026-05-04,C170,Madina,Office cleaning,430,Completed,5
+506,2026-01-26,C143,East Legon,Office cleaning,480,Completed,5
+507,2026-10-23,C166,Spintex,Home cleaning,300,Completed,4
+508,2026-07-14,C162,Spintex,Deep cleaning,600,Completed,5
+509,2026-09-27,C169,East Legon,Home cleaning,230,Completed,5
+510,2026-04-25,C068,East Legon,Deep cleaning,630,Cancelled,
+511,2026-06-28,C123,Osu,Laundry,120,Completed,5
+512,2026-09-28,C053,Osu,Home cleaning,250,Completed,5
+513,2026-03-30,C170,Spintex,Home cleaning,250,Completed,5
+514,2026-11-30,C012,East Legon,Laundry,150,Completed,4
+515,2026-08-08,C040,East Legon,Laundry,150,Completed,3
+516,2026-09-25,C116,Madina,Home cleaning,250,Completed,4
+517,2026-02-27,C123,Adenta,Laundry,170,Completed,3
+518,2026-07-07,C170,Adenta,Office cleaning,500,Completed,4
+519,2026-07-15,C143,Adenta,Home cleaning,230,Completed,5
+520,2026-04-02,C140,East Legon,Home cleaning,250,Completed,4
+521,2026-08-13,C163,Spintex,Home cleaning,230,Completed,4
+522,2026-05-29,C096,Madina,Home cleaning,280,Completed,4
+523,2026-06-01,C111,Osu,Home cleaning,250,Cancelled,
+524,2026-07-17,C034,Osu,Home cleaning,250,Completed,5
+525,2026-10-25,C171,Adenta,Laundry,120,Completed,5
+526,2026-08-17,C135,Spintex,Home cleaning,280,Completed,5
+527,2026-01-14,C145,Spintex,Deep cleaning,630,Completed,5
+528,2026-08-31,C017,Spintex,Home cleaning,280,Completed,4
+529,2026-01-05,C052,Spintex,Deep cleaning,650,Completed,3
+530,2026-10-11,C100,Spintex,Office cleaning,430,Completed,3
+531,2026-10-20,C027,Spintex,Laundry,100,Completed,5
+532,2026-08-21,C175,Adenta,Home cleaning,250,Completed,4
+533,2026-08-02,C036,Spintex,Home cleaning,230,Completed,5
+534,2026-06-21,C002,Adenta,Home cleaning,300,Completed,4
+535,2026-06-10,C170,East Legon,Home cleaning,300,Completed,4
+536,2026-01-27,C064,Spintex,Laundry,150,Completed,5
+537,2026-04-14,C054,Osu,Home cleaning,250,Completed,5
+538,2026-10-26,C088,Adenta,Office cleaning,480,Completed,5
+539,2026-01-27,C003,Osu,Deep cleaning,580,Completed,4
+540,2026-06-15,C057,Spintex,Deep cleaning,600,Completed,4
+541,2026-10-31,C104,Spintex,Home cleaning,250,Completed,5
+542,2026-08-11,C032,Madina,Home cleaning,250,Completed,5
+543,2026-11-02,C004,Osu,Home cleaning,250,Completed,4
+544,2026-05-31,C137,Adenta,Office cleaning,450,Completed,5
+545,2026-09-22,C025,Adenta,Office cleaning,430,Completed,5
+546,2026-05-12,C114,Spintex,Home cleaning,250,Completed,5
+547,2026-03-10,C115,East Legon,Laundry,120,Completed,5
+548,2026-10-15,C080,East Legon,Office cleaning,450,Completed,5
+549,2026-04-29,C009,East Legon,Home cleaning,280,Completed,4
+550,2026-10-07,C051,Spintex,Home cleaning,250,Completed,5
+551,2026-07-25,C091,Madina,Home cleaning,250,Completed,5
+552,2026-09-27,C126,East Legon,Laundry,100,Completed,5
+553,2026-02-17,C072,East Legon,Deep cleaning,650,Completed,5
+554,2026-04-14,C070,Adenta,Office cleaning,500,Completed,5
+555,2026-11-03,C001,East Legon,Home cleaning,250,Completed,5
+556,2026-01-26,C090,Spintex,Office cleaning,480,Completed,4
+557,2026-04-02,C077,Madina,Office cleaning,500,Completed,4
+558,2026-02-27,C153,Spintex,Office cleaning,480,Completed,3
+559,2026-10-24,C166,Adenta,Home cleaning,280,Completed,5
+560,2026-07-11,C042,East Legon,Home cleaning,250,Completed,5
+561,2026-01-03,C123,East Legon,Home cleaning,250,Completed,4
+562,2026-05-03,C128,East Legon,Home cleaning,300,Completed,5
+563,2026-05-06,C138,Madina,Home cleaning,300,Completed,4
+564,2026-05-26,C053,Adenta,Laundry,120,Completed,5
+565,2026-05-03,C004,Madina,Deep cleaning,580,Completed,4
+566,2026-10-20,C059,Madina,Office cleaning,450,Completed,4
+567,2026-01-16,C160,Osu,Home cleaning,230,Completed,4
+568,2026-02-13,C056,Adenta,Laundry,120,Completed,5
+569,2026-02-01,C019,Osu,Office cleaning,450,Completed,5
+570,2026-11-13,C045,East Legon,Home cleaning,250,Completed,3
+571,2026-10-31,C003,East Legon,Office cleaning,480,Cancelled,
+572,2026-01-17,C063,Adenta,Office cleaning,500,Completed,5
+573,2026-06-26,C053,Adenta,Home cleaning,250,Completed,5
+574,2026-02-04,C123,Madina,Office cleaning,480,Cancelled,
+575,2026-06-18,C155,Madina,Deep cleaning,600,Cancelled,
+576,2026-01-26,C106,Madina,Laundry,120,Completed,5
+577,2026-09-10,C128,Adenta,Laundry,120,Completed,5
+578,2026-01-28,C175,Osu,Laundry,120,Completed,4
+579,2026-09-20,C152,Osu,Laundry,100,Completed,3
+580,2026-05-10,C060,Adenta,Office cleaning,450,Completed,5
+581,2026-09-10,C176,Madina,Deep cleaning,630,Completed,5
+582,2026-11-17,C088,Spintex,Home cleaning,280,Completed,5
+583,2026-06-23,C110,East Legon,Home cleaning,230,Completed,4
+584,2026-02-26,C122,Spintex,Deep cleaning,630,Completed,5
+585,2026-06-21,C022,East Legon,Deep cleaning,630,Completed,5
+586,2026-05-30,C070,Adenta,Deep cleaning,630,Completed,4
+587,2026-05-04,C175,Madina,Deep cleaning,630,Completed,5
+588,2026-05-19,C039,East Legon,Home cleaning,250,Completed,4
+589,2026-11-09,C101,East Legon,Laundry,150,Completed,4
+590,2026-11-07,C042,Spintex,Laundry,170,Completed,3
+591,2026-02-23,C117,Osu,Laundry,120,Cancelled,
+592,2026-02-21,C132,Spintex,Office cleaning,450,Cancelled,
+593,2026-05-10,C020,Osu,Laundry,170,Completed,4
+594,2026-06-01,C170,Spintex,Home cleaning,300,Completed,5
+595,2026-09-13,C178,Madina,Home cleaning,230,Completed,5
+596,2026-03-02,C115,East Legon,Laundry,170,Completed,5
+597,2026-08-23,C084,Spintex,Office cleaning,450,Completed,3
+598,2026-05-19,C151,Osu,Laundry,170,Completed,3
+599,2026-10-29,C072,Adenta,Home cleaning,250,Completed,5
+600,2026-10-08,C167,Madina,Home cleaning,280,Cancelled,

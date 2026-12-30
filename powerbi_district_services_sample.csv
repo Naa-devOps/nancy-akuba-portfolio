@@ -1,0 +1,151 @@
+region,district,year,population,households_with_water,households,schools
+Greater Accra,Greater Accra District 1,2022,169235,35336,42308,69
+Greater Accra,Greater Accra District 1,2023,172619,36905,43154,70
+Greater Accra,Greater Accra District 1,2024,176072,38524,44018,72
+Greater Accra,Greater Accra District 1,2025,179593,40193,44898,70
+Greater Accra,Greater Accra District 1,2026,183185,41912,45796,77
+Greater Accra,Greater Accra District 2,2022,52667,10104,13166,23
+Greater Accra,Greater Accra District 2,2023,53720,10575,13430,20
+Greater Accra,Greater Accra District 2,2024,54794,11060,13698,21
+Greater Accra,Greater Accra District 2,2025,55890,11561,13972,27
+Greater Accra,Greater Accra District 2,2026,57008,12078,14252,19
+Greater Accra,Greater Accra District 3,2022,82506,11822,20626,38
+Greater Accra,Greater Accra District 3,2023,84156,12480,21039,32
+Greater Accra,Greater Accra District 3,2024,85839,13158,21459,35
+Greater Accra,Greater Accra District 3,2025,87556,13860,21889,32
+Greater Accra,Greater Accra District 3,2026,89307,14583,22326,36
+Greater Accra,Greater Accra District 4,2022,140393,26703,35098,58
+Greater Accra,Greater Accra District 4,2023,143200,27953,35800,56
+Greater Accra,Greater Accra District 4,2024,146064,29243,36516,59
+Greater Accra,Greater Accra District 4,2025,148986,30572,37246,60
+Greater Accra,Greater Accra District 4,2026,151965,31944,37991,64
+Greater Accra,Greater Accra District 5,2022,91734,16013,22933,40
+Greater Accra,Greater Accra District 5,2023,93568,16802,23392,40
+Greater Accra,Greater Accra District 5,2024,95440,17615,23860,36
+Greater Accra,Greater Accra District 5,2025,97348,18454,24337,39
+Greater Accra,Greater Accra District 5,2026,99295,19319,24823,41
+Greater Accra,Greater Accra District 6,2022,143277,20698,35819,61
+Greater Accra,Greater Accra District 6,2023,146142,21842,36535,59
+Greater Accra,Greater Accra District 6,2024,149065,23024,37266,57
+Greater Accra,Greater Accra District 6,2025,152046,24245,38011,60
+Greater Accra,Greater Accra District 6,2026,155087,25505,38771,66
+Ashanti,Ashanti District 1,2022,171401,33630,42850,67
+Ashanti,Ashanti District 1,2023,174829,35177,43707,71
+Ashanti,Ashanti District 1,2024,178325,36772,44581,68
+Ashanti,Ashanti District 1,2025,181892,38417,45473,71
+Ashanti,Ashanti District 1,2026,185529,40113,46382,75
+Ashanti,Ashanti District 2,2022,238463,39600,59615,100
+Ashanti,Ashanti District 2,2023,243232,41609,60808,100
+Ashanti,Ashanti District 2,2024,248096,43681,62024,97
+Ashanti,Ashanti District 2,2025,253058,45820,63264,102
+Ashanti,Ashanti District 2,2026,258120,48027,64530,106
+Ashanti,Ashanti District 3,2022,135090,24887,33772,57
+Ashanti,Ashanti District 3,2023,137791,26073,34447,60
+Ashanti,Ashanti District 3,2024,140547,27297,35136,57
+Ashanti,Ashanti District 3,2025,143358,28560,35839,55
+Ashanti,Ashanti District 3,2026,146225,29863,36556,59
+Ashanti,Ashanti District 4,2022,157875,29938,39468,60
+Ashanti,Ashanti District 4,2023,161032,31342,40258,69
+Ashanti,Ashanti District 4,2024,164253,32790,41063,66
+Ashanti,Ashanti District 4,2025,167538,34283,41884,69
+Ashanti,Ashanti District 4,2026,170888,35824,42722,70
+Ashanti,Ashanti District 5,2022,109604,23076,27401,41
+Ashanti,Ashanti District 5,2023,111796,24097,27949,49
+Ashanti,Ashanti District 5,2024,114032,25149,28508,43
+Ashanti,Ashanti District 5,2025,116312,26234,29078,49
+Ashanti,Ashanti District 5,2026,118638,27351,29659,45
+Ashanti,Ashanti District 6,2022,120464,15550,30116,47
+Ashanti,Ashanti District 6,2023,122873,16476,30718,47
+Ashanti,Ashanti District 6,2024,125330,17432,31332,53
+Ashanti,Ashanti District 6,2025,127837,18420,31959,54
+Ashanti,Ashanti District 6,2026,130394,19440,32598,54
+Northern,Northern District 1,2022,144851,21981,36212,59
+Northern,Northern District 1,2023,147748,23160,36937,61
+Northern,Northern District 1,2024,150702,24376,37675,59
+Northern,Northern District 1,2025,153717,25633,38429,60
+Northern,Northern District 1,2026,156791,26929,39197,67
+Northern,Northern District 2,2022,232848,38331,58212,94
+Northern,Northern District 2,2023,237504,40285,59376,94
+Northern,Northern District 2,2024,242255,42301,60563,96
+Northern,Northern District 2,2025,247100,44383,61775,100
+Northern,Northern District 2,2026,252042,46531,63010,98
+Northern,Northern District 3,2022,148319,17676,37079,56
+Northern,Northern District 3,2023,151285,18786,37821,60
+Northern,Northern District 3,2024,154311,19933,38577,64
+Northern,Northern District 3,2025,157397,21119,39349,65
+Northern,Northern District 3,2026,160545,22344,40136,64
+Northern,Northern District 4,2022,190397,35294,47599,75
+Northern,Northern District 4,2023,194204,36971,48551,76
+Northern,Northern District 4,2024,198089,38701,49522,79
+Northern,Northern District 4,2025,202050,40485,50512,80
+Northern,Northern District 4,2026,206091,42325,51522,87
+Northern,Northern District 5,2022,72752,14720,18188,26
+Northern,Northern District 5,2023,74207,15384,18551,32
+Northern,Northern District 5,2024,75691,16071,18922,31
+Northern,Northern District 5,2025,77205,16779,19301,29
+Northern,Northern District 5,2026,78749,17508,19687,34
+Northern,Northern District 6,2022,200524,40531,50131,78
+Northern,Northern District 6,2023,204534,42363,51133,86
+Northern,Northern District 6,2024,208625,44254,52156,84
+Northern,Northern District 6,2025,212797,46203,53199,85
+Northern,Northern District 6,2026,217053,48212,54263,86
+Volta,Volta District 1,2022,121068,14756,30267,46
+Volta,Volta District 1,2023,123489,15668,30872,51
+Volta,Volta District 1,2024,125959,16611,31489,47
+Volta,Volta District 1,2025,128478,17586,32119,56
+Volta,Volta District 1,2026,131047,18593,32761,50
+Volta,Volta District 2,2022,71939,14125,17984,30
+Volta,Volta District 2,2023,73377,14774,18344,29
+Volta,Volta District 2,2024,74845,15444,18711,26
+Volta,Volta District 2,2025,76342,16135,19085,34
+Volta,Volta District 2,2026,77869,16847,19467,30
+Volta,Volta District 3,2022,157144,22001,39286,59
+Volta,Volta District 3,2023,160286,23242,40071,68
+Volta,Volta District 3,2024,163492,24524,40873,70
+Volta,Volta District 3,2025,166762,25848,41690,63
+Volta,Volta District 3,2026,170097,27216,42524,65
+Volta,Volta District 4,2022,180997,35337,45249,70
+Volta,Volta District 4,2023,184616,36967,46154,77
+Volta,Volta District 4,2024,188309,38648,47077,75
+Volta,Volta District 4,2025,192075,40381,48018,77
+Volta,Volta District 4,2026,195916,42168,48979,80
+Volta,Volta District 5,2022,126779,20990,31694,50
+Volta,Volta District 5,2023,129314,22056,32328,51
+Volta,Volta District 5,2024,131900,23157,32975,57
+Volta,Volta District 5,2025,134538,24293,33634,53
+Volta,Volta District 5,2026,137229,25465,34307,55
+Volta,Volta District 6,2022,191397,31811,47849,73
+Volta,Volta District 6,2023,195224,33423,48806,78
+Volta,Volta District 6,2024,199129,35087,49782,78
+Volta,Volta District 6,2025,203112,36805,50778,78
+Volta,Volta District 6,2026,207174,38576,51793,87
+Western,Western District 1,2022,110269,17079,27567,42
+Western,Western District 1,2023,112474,17983,28118,45
+Western,Western District 1,2024,114723,18916,28680,43
+Western,Western District 1,2025,117018,19879,29254,44
+Western,Western District 1,2026,119358,20874,29839,50
+Western,Western District 2,2022,142316,23298,35579,59
+Western,Western District 2,2023,145162,24489,36290,58
+Western,Western District 2,2024,148065,25719,37016,56
+Western,Western District 2,2025,151026,26989,37756,62
+Western,Western District 2,2026,154047,28299,38511,66
+Western,Western District 3,2022,126356,22527,31589,51
+Western,Western District 3,2023,128883,23621,32220,49
+Western,Western District 3,2024,131460,24751,32865,56
+Western,Western District 3,2025,134089,25916,33522,52
+Western,Western District 3,2026,136771,27118,34192,57
+Western,Western District 4,2022,159005,33298,39751,67
+Western,Western District 4,2023,162185,34775,40546,64
+Western,Western District 4,2024,165428,36297,41357,68
+Western,Western District 4,2025,168737,37867,42184,67
+Western,Western District 4,2026,172112,39485,43028,66
+Western,Western District 5,2022,145611,18791,36402,58
+Western,Western District 5,2023,148523,19910,37130,57
+Western,Western District 5,2024,151493,21065,37873,65
+Western,Western District 5,2025,154523,22259,38630,58
+Western,Western District 5,2026,157614,23493,39403,67
+Western,Western District 6,2022,243798,32246,60949,97
+Western,Western District 6,2023,248673,34135,62168,100
+Western,Western District 6,2024,253647,36086,63411,101
+Western,Western District 6,2025,258720,38101,64680,108
+Western,Western District 6,2026,263894,40182,65973,106
